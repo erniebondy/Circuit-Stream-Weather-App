@@ -1,3 +1,15 @@
+# How To
+To start the project, use `npm install` to install necessary packages
+
+Once the packages are installed use `npm run dev` to start the local server
+
+Navigate to **localhost:5173** to view the app!
+
+## The Weather App
+Use the links to nagivate between *Today* and *Future Forecast*
+
+Use the *City Name* text box to search for a city byh name and select the specific city from the list displayed
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.

@@ -8,12 +8,6 @@ import Container from "@mui/material/Container";
 
 function WeatherData(args) {
 
-    // const styles {
-    //     weatherData: {
-    //         Card
-    //     }
-    // };
-
     const {forecastOption} = args;
     const {weatherData, city} = useContext(LocationContext);
 
